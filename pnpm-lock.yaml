@@ -289,8 +289,8 @@ importers:
         specifier: ^8.3.0
         version: 8.3.0(reflect-metadata@0.2.2)
       tar:
-        specifier: ^8.0.4
-        version: 8.0.4
+        specifier: ^8.1.2
+        version: 8.1.2
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -2548,8 +2548,8 @@ packages:
     resolution: {integrity: sha512-XsSgJYzoRJ1GfD5IOJorwRy77eIEv8I1p+3wDQGkDIEbVd8BFXCy4PTQ8diPtuazRRHq6IWidBg2m3rDrqNtcA==}
     engines: {node: '>=18'}
 
-  tar@8.0.4:
-    resolution: {integrity: sha512-efl2GHJOnqAV5jVrxbM8T3KrLyCAdcwtqF7tJOEJAe1S8rUJSkGrPu6nSZLJP6/KE7U2hDpMcktnKLx3iPwcZQ==}
+  tar@8.1.2:
+    resolution: {integrity: sha512-yzdgDKPqRFlEYBtTJVP91hT2zyTwadRzAALlGccmGhNYucV2iJyShQLTdSAh/YY9efLmjNjkktsvAwhVg6Sifw==}
     engines: {node: '>=22'}
 
   tinybench@6.2.4:
@@ -5147,7 +5147,7 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript-eslint/types'
 
-  tar@8.0.4: {}
+  tar@8.1.2: {}
 
   tinybench@6.2.4: {}
 
