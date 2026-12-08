@@ -42,7 +42,7 @@
     "@podman-desktop/grype-extension-api": "workspace:^",
     "@octokit/rest": "^22.0.1",
     "adm-zip": "^0.6.1",
-    "tar": "^8.1.2",
+    "tar": "^8.1.3",
     "inversify": "^8.3.0",
     "zod": "^4.6.7"
   }
