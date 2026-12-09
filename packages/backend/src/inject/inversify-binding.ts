@@ -19,7 +19,7 @@
 import type { ExtensionContext as PodmanDesktopExtensionContext, TelemetryLogger } from '@podman-desktop/api';
 import { Container } from 'inversify';
 
-import { ExtensionContextSymbol, StartupSymbol, TelemetryLoggerSymbol } from '/@/inject/symbol';
+import { ExtensionContextSymbol, StartupService, TelemetryLoggerSymbol } from '/@/inject/symbol';
 import type { AsyncInit } from '/@/utils/async-init';
 import { servicesModule } from '/@/services/services-module';
 import type { IAsyncDisposable } from '/@/utils/async-disposable';
@@ -43,7 +43,7 @@ export class InversifyBinding implements AsyncInit<never, Container>, IAsyncDisp
     await this.#container.loadAsync(utilsModule);
 
     // instantiate all startup services
-    await this.#container?.getAllAsync(StartupSymbol);
+    await this.#container?.getAllAsync(StartupService);
 
     return this.#container;
   }
