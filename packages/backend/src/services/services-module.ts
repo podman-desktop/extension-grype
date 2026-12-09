@@ -19,7 +19,7 @@
 import { ContainerModule } from 'inversify';
 import { SyftService } from '/@/services/syft-service';
 import { GrypeService } from '/@/services/grype-service';
-import { StartupSymbol } from '/@/inject/symbol';
+import { StartupService } from '/@/inject/symbol';
 import { ApiService } from '/@/services/api-service';
 import { ImageCheckerProvider } from '/@/services/image-checker-provider';
 import { CacheService } from '/@/services/cache-service';
@@ -32,9 +32,9 @@ const servicesModule = new ContainerModule(options => {
   options.bind<CacheService>(CacheService).toSelf().inSingletonScope();
 
   // mark it as a startup service
-  options.bind(StartupSymbol).toService(GrypeService);
-  options.bind(StartupSymbol).toService(SyftService);
-  options.bind(StartupSymbol).toService(ImageCheckerProvider);
+  options.bind(StartupService).toService(GrypeService);
+  options.bind(StartupService).toService(SyftService);
+  options.bind(StartupService).toService(ImageCheckerProvider);
 });
 
 export { servicesModule };

@@ -18,4 +18,4 @@
 
 export const ExtensionContextSymbol = Symbol.for('ExtensionContext');
 export const TelemetryLoggerSymbol = Symbol.for('TelemetryLogger');
-export const StartupSymbol = Symbol('StartupSymbol');
+export const StartupService = Symbol('StartupService');
