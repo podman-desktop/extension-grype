@@ -20,24 +20,12 @@ import podmanDesktop from '@podman-desktop/eslint-config';
 import globals from 'globals';
 import js from '@eslint/js';
 import typescriptLint from 'typescript-eslint';
-import importPlugin from 'eslint-plugin-import';
-import { fixupConfigRules, fixupPluginRules } from '@eslint/compat';
-import { fileURLToPath } from 'node:url';
-import path from 'node:path';
-import { FlatCompat } from '@eslint/eslintrc';
+import { fixupPluginRules } from '@eslint/compat';
 import unicorn from 'eslint-plugin-unicorn';
 import noNull from 'eslint-plugin-no-null';
 import sonarjs from 'eslint-plugin-sonarjs';
 import simpleImportSort from 'eslint-plugin-simple-import-sort';
 import vitest from '@vitest/eslint-plugin';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-  recommendedConfig: js.configs.recommended,
-  allConfig: js.configs.all,
-});
 
 export default [
   ...podmanDesktop,
@@ -60,21 +48,17 @@ export default [
   js.configs.recommended,
   ...typescriptLint.configs.recommended,
   sonarjs.configs.recommended,
-  ...fixupConfigRules(
-    compat.extends('plugin:import/recommended', 'plugin:import/typescript'),
-  ),
   {
     plugins: {
       // compliant v9 plug-ins
       unicorn,
       // non-compliant v9 plug-ins
-      import: fixupPluginRules(importPlugin),
       'no-null': fixupPluginRules(noNull),
       'simple-import-sort': fixupPluginRules(simpleImportSort),
       vitest,
     },
     settings: {
-      'import/resolver': {
+      'import-x/resolver': {
         typescript: true,
         node: true,
 
@@ -148,21 +132,21 @@ export default [
        */
       quotes: ['error', 'single', { allowTemplateLiterals: true }],
 
-      // disabled import/namespace rule as the plug-in is not fully compatible using the compat mode
-      'import/namespace': 'off',
-      'import/no-duplicates': 'error',
-      'import/first': 'error',
-      'import/newline-after-import': 'error',
-      'import/no-unresolved': 'off',
-      'import/default': 'off',
-      'import/no-named-as-default-member': 'off',
-      'import/no-named-as-default': 'off',
+      // disabled import-x/namespace rule as the plug-in is not fully compatible using the compat mode
+      'import-x/namespace': 'off',
+      'import-x/no-duplicates': 'error',
+      'import-x/first': 'error',
+      'import-x/newline-after-import': 'error',
+      'import-x/no-unresolved': 'off',
+      'import-x/default': 'off',
+      'import-x/no-named-as-default-member': 'off',
+      'import-x/no-named-as-default': 'off',
       'sonarjs/cognitive-complexity': 'off',
       'sonarjs/no-duplicate-string': 'off',
       'sonarjs/no-empty-collection': 'off',
       'sonarjs/no-small-switch': 'off',
       'sonarjs/no-unused-expressions': 'off',
-      'import/no-extraneous-dependencies': 'error',
+      'import-x/no-extraneous-dependencies': 'error',
 
       // disabled as code in this project is not yet compliant:
       'no-undef': 'off',
