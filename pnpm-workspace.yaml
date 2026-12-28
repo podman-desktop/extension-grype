@@ -22,6 +22,7 @@ overrides:
   fast-uri@>=4.0.0: ^4.1.4
   source-map-js@^1: ^1.2.2
   minimatch@^11: ^11.0.10
+  parse5@^8: ^8.1.1
 nodeLinker: hoisted
 allowBuilds:
   esbuild: true
