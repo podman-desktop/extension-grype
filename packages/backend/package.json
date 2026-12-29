@@ -36,7 +36,7 @@
     "vite": "^8.4.6",
     "vitest": "^5.1.2",
     "semver": "^7.8.6",
-    "json-schema-to-typescript": "^16.0.0"
+    "json-schema-to-typescript": "^17.0.1"
   },
   "dependencies": {
     "@podman-desktop/grype-extension-api": "workspace:^",
