@@ -260,8 +260,8 @@ importers:
         specifier: ^1.31.0
         version: 1.31.0
       json-schema-to-typescript:
-        specifier: ^16.0.0
-        version: 16.0.0
+        specifier: ^17.0.2
+        version: 17.0.2
       unplugin-dts:
         specifier: ^1.1.2
         version: 1.1.2(rolldown@1.6.0)(rollup@4.59.0)(supports-color@8.1.1)(typescript@6.0.3)(vite@8.4.6(@types/node@24.19.5)(yaml@2.9.1))
@@ -306,8 +306,8 @@ importers:
         specifier: ^7.8.0
         version: 7.8.0
       json-schema-to-typescript:
-        specifier: ^16.0.0
-        version: 16.0.0
+        specifier: ^17.0.2
+        version: 17.0.2
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -338,9 +338,11 @@ importers:
 
 packages:
 
-  '@apidevtools/json-schema-ref-parser@11.9.3':
-    resolution: {integrity: sha512-60vepv88RwcJtSHrD6MjIL6Ta3SOYbgfnkHb+ppAVK+o9mXprRtulx7VlRl3lN3bbvysAfCS7WMVfhUYemB0IQ==}
-    engines: {node: '>= 16'}
+  '@apidevtools/json-schema-ref-parser@16.1.9':
+    resolution: {integrity: sha512-C+MRFb0b7k140L2oOHA1Ki2BZM8c97ka8dzG3IQdTgmWMkg+NPDAWIrIwmKABJx9p+8MnkU2qliDHKxwo9fu0w==}
+    engines: {node: '>=22.19.0'}
+    peerDependencies:
+      '@types/json-schema': ^7.0.15
 
   '@babel/helper-string-parser@7.29.7':
     resolution: {integrity: sha512-Pb5ijPrZ89GDH8223L4UP8i6QApWxs04RbPQJTeWDV0/keR2E36MeKnyr6LYmUUvqRRI+Iv87SuF1W6ErINzYw==}
@@ -485,9 +487,6 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
-
-  '@jsdevtools/ono@7.1.3':
-    resolution: {integrity: sha512-4JQNk+3mVzK3xh2rqd6RB4J46qUR19azEHBneZyTZM+c456qOrbbM/5xcR8huNCCcbVt7+UmizG6GuUvPvKUYg==}
 
   '@keyv/bigmap@1.3.1':
     resolution: {integrity: sha512-WbzE9sdmQtKy8vrNPa9BRnwZh5UF4s1KTmSK0KUVLo3eff5BlQNNWDnFOouNpKfPKDnms9xynJjsMYjMaT/aFQ==}
@@ -1865,10 +1864,6 @@ packages:
   js-tokens@10.0.0:
     resolution: {integrity: sha512-lM/UBzQmfJRo9ABXbPWemivdCW8V2G8FHaHdypQaIy523snUjog0W71ayWXTjiR+ixeMyVHN2XcpnTd/liPg/Q==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
-    hasBin: true
-
   js-yaml@5.4.2:
     resolution: {integrity: sha512-m+aqu+LwO1O6sIopafj8HUVl5aawITwZQe/yHpMCKjaWBaA/d07B/QdMb3529REftiU+RMMHL3Vlsw3hON7vWg==}
     hasBin: true
@@ -1878,9 +1873,9 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  json-schema-to-typescript@16.0.0:
-    resolution: {integrity: sha512-Ah6kK4q6SjlMzWBH1eNOQkdRh5Qhr5T/RCFwfjQqWZA7UDW+N47A8wfyoiN0L884s4L4bAEI54IjIuN3/u0B/A==}
-    engines: {node: '>=16.0.0'}
+  json-schema-to-typescript@17.0.2:
+    resolution: {integrity: sha512-qFGDQBaOLB+/gcCrtG4NkNHRYlbSZxtQFE80wDQMuqhRn/wI/B7oXGvKAFSbdRdQM3hIlRRiCzXj1wJz4ZHRWg==}
+    engines: {node: '>=22.19.0'}
     hasBin: true
 
   json-schema-traverse@0.4.1:
@@ -2626,11 +2621,10 @@ packages:
 
 snapshots:
 
-  '@apidevtools/json-schema-ref-parser@11.9.3':
+  '@apidevtools/json-schema-ref-parser@16.1.9(@types/json-schema@7.0.15)':
     dependencies:
-      '@jsdevtools/ono': 7.1.3
       '@types/json-schema': 7.0.15
-      js-yaml: 4.3.2
+      js-yaml: 5.4.2
 
   '@babel/helper-string-parser@7.29.7': {}
 
@@ -2770,8 +2764,6 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
-
-  '@jsdevtools/ono@7.1.3': {}
 
   '@keyv/bigmap@1.3.1(keyv@5.6.0)':
     dependencies:
@@ -4122,19 +4114,15 @@ snapshots:
 
   js-tokens@10.0.0: {}
 
-  js-yaml@4.3.2:
-    dependencies:
-      argparse: 2.0.1
-
   js-yaml@5.4.2:
     dependencies:
       argparse: 2.0.1
 
   jsesc@3.1.0: {}
 
-  json-schema-to-typescript@16.0.0:
+  json-schema-to-typescript@17.0.2:
     dependencies:
-      '@apidevtools/json-schema-ref-parser': 11.9.3
+      '@apidevtools/json-schema-ref-parser': 16.1.9(@types/json-schema@7.0.15)
       '@types/json-schema': 7.0.15
       '@types/lodash': 4.17.25
       js-yaml: 5.4.2
