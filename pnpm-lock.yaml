@@ -172,8 +172,8 @@ overrides:
   postcss: '>=8.5.18'
   esbuild: '>=0.28.1'
   browserslist: '>=4.28.7'
-  js-yaml@>=4.0.0 <5.0.0: 4.3.2
-  js-yaml@>=5.0.0: 5.4.2
+  js-yaml@^4: ^4.3.3
+  js-yaml@^5: ^5.4.2
   fast-uri@>=3.0.0 <4.0.0: ^3.1.9
   fast-uri@>=4.0.0: ^4.1.4
   source-map-js@^1: ^1.2.2
@@ -466,9 +466,6 @@ packages:
     resolution: {integrity: sha512-mfgrGQWG5yOzrZnn6wNz6VAYl5zEivJDYy1kOylSpfflOjYEAX4SqFbZ7r31cpHO5f8RsQDBhndVp/fFl8ehQw==}
     peerDependencies:
       reflect-metadata: ~0.2.2
-
-  '@isaacs/nonrecursive-glob-match@1.1.13':
-    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
 
   '@isaacs/nonrecursive-glob-match@1.1.14':
     resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
@@ -1868,8 +1865,8 @@ packages:
   js-tokens@10.0.0:
     resolution: {integrity: sha512-lM/UBzQmfJRo9ABXbPWemivdCW8V2G8FHaHdypQaIy523snUjog0W71ayWXTjiR+ixeMyVHN2XcpnTd/liPg/Q==}
 
-  js-yaml@4.3.2:
-    resolution: {integrity: sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA==}
+  js-yaml@4.3.3:
+    resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
   js-yaml@5.4.2:
@@ -2019,10 +2016,6 @@ packages:
 
   mdn-data@2.35.0:
     resolution: {integrity: sha512-k+1+dEIm2z/BEfdvYzT/fIyAGeDBo/1AJNJI4ilFXJRYoxP/3Ds+GP8shAOIq8jYXY9N5nGB3Ag104NsagmLAA==}
-
-  minimatch@11.0.28:
-    resolution: {integrity: sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==}
-    engines: {node: 20 || >=22}
 
   minimatch@11.0.30:
     resolution: {integrity: sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==}
@@ -2637,7 +2630,7 @@ snapshots:
     dependencies:
       '@jsdevtools/ono': 7.1.3
       '@types/json-schema': 7.0.15
-      js-yaml: 4.3.2
+      js-yaml: 4.3.3
 
   '@babel/helper-string-parser@7.29.7': {}
 
@@ -2756,8 +2749,6 @@ snapshots:
   '@inversifyjs/reflect-metadata-utils@1.5.2(reflect-metadata@0.2.2)':
     dependencies:
       reflect-metadata: 0.2.2
-
-  '@isaacs/nonrecursive-glob-match@1.1.13': {}
 
   '@isaacs/nonrecursive-glob-match@1.1.14': {}
 
@@ -3659,7 +3650,7 @@ snapshots:
       eslint: 10.17.0(supports-color@8.1.1)
       eslint-import-context: 0.1.9(unrs-resolver@1.13.0)
       is-glob: 4.0.3
-      minimatch: 11.0.28
+      minimatch: 11.0.30
       semver: 7.8.6
       stable-hash-x: 0.2.0
       unrs-resolver: 1.13.0
@@ -4131,7 +4122,7 @@ snapshots:
 
   js-tokens@10.0.0: {}
 
-  js-yaml@4.3.2:
+  js-yaml@4.3.3:
     dependencies:
       argparse: 2.0.1
 
@@ -4257,11 +4248,6 @@ snapshots:
   math-intrinsics@1.1.0: {}
 
   mdn-data@2.35.0: {}
-
-  minimatch@11.0.28:
-    dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.13
-      brace-expansion: 5.0.12
 
   minimatch@11.0.30:
     dependencies:
